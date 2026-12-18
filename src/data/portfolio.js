@@ -28,4 +28,12 @@ export const projects = [
     demo: '', image: '/todo-preview.svg',
     featured: true,
   },
+  {
+    title: 'MERNify – Music Streaming Platform', category: 'full-stack application',
+    description: 'A Spotify-inspired music streaming platform built with MongoDB, Express.js, React, and Node.js. Features secure authentication, music uploads, playlists, favorites, artist accounts, and an interactive music player. ', stack: ["FULL MERN STACK"],
+    github: "https://github.com/bisheshshahi2001-png/music-app",
+    demo: 'https://music-app-1-0eqv.onrender.com/',
+    image: '/music.png',
+    featured: true
+  }
 ]
